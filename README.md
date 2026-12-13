@@ -1,5 +1,9 @@
 # QP-02 • Quantum experiment discovery
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+The search uses [photonic noise](https://github.com/alvarovillalbaa/photonic-noise) assumptions and supplies an analyzer setting to [adaptive control](https://github.com/alvarovillalbaa/adaptive-quantum-control).
+
 **Hypothesis.** Optimizing analyzer angle and separation can reveal polarization
 memory with fewer emitted photons. An ideal joint measurement on a product
 input provides a control for the effect of using a singlet.
@@ -29,7 +33,7 @@ hypothesis and 128 pairs per block. The repeated test assumes the true
 parameter values are known. Its error rates are Monte Carlo diagnostics.
 
 Only the best local analyzer angle in radians transfers to
-[QP-03](../adaptive-quantum-control/README.md). QP-03 chooses the timestamps.
+[QP-03](https://github.com/alvarovillalbaa/adaptive-quantum-control). QP-03 chooses the timestamps.
 Ideal Bell measurements are model assumptions. The comparison establishes
 no laboratory advantage or global optimum outside the search grid.
 
